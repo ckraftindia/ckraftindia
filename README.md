@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ckraft-wordmark-black.png" alt="CKraft — Crafting Digital Possibilities" width="520" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="ckraft-wordmark.png"><source media="(prefers-color-scheme: light)" srcset="ckraft-wordmark-black.png"><img alt="CKraft" src="ckraft-wordmark-black.png" width="520"></picture>
 </p>
 
 <h1 align="center">CKraft</h1>
@@ -23,6 +23,6 @@
 ---
 
 <p align="center">
-  <img src="favicon-transparent.png" alt="CKraft mark" width="64" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="ckraft-mark.png"><source media="(prefers-color-scheme: light)" srcset="favicon-transparent.png"><img alt="CKraft mark" src="favicon-transparent.png" width="64"></picture>
 </p>
 <p align="center"><em>CKraft — Crafting Digital Possibilities</em></p>
