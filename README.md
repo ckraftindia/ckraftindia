@@ -20,25 +20,6 @@
 
 ---
 
-## ⭐ Featured project: TeleDrive
-
-<p align="center">
-  <img src="logo.png" alt="TeleDrive by CKraft" width="140" />
-</p>
-
-**[TeleDrive by CKraft](https://github.com/ckraftindia/TeleDrive)** — your private Telegram channel as a disk drive, for **Windows** and **Linux**.
-
-<p align="center">
-  <a href="https://github.com/ckraftindia/TeleDrive/releases/download/v1.1.0/TeleDrive-Setup.exe"><img src="https://img.shields.io/badge/Download_for-Windows-7C3AED?style=for-the-badge&logo=windows&logoColor=white" alt="Download TeleDrive for Windows" /></a>
-  <a href="https://github.com/ckraftindia/TeleDrive/releases/download/v1.1.0/TeleDrive-Linux.AppImage"><img src="https://img.shields.io/badge/Download_for-Linux-8B5CF6?style=for-the-badge&logo=linux&logoColor=white" alt="Download TeleDrive for Linux" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ckraftindia/TeleDrive/releases/tag/v1.1.0">Release notes (v1.1.0)</a> · <a href="https://github.com/ckraftindia/TeleDrive">Repository</a>
-</p>
-
----
-
 <p align="center">
   <img src="ckraft-mark.png" alt="CKraft mark" width="64" />
 </p>
