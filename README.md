@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="ckraft-wordmark.png" alt="CKraft" width="420" />
-</p>
+<img src="ckraft-banner.png" alt="CKraft — Crafting Digital Possibilities" width="100%" />
 
 <h1 align="center">CKraft</h1>
 <p align="center"><strong>Crafting Digital Possibilities</strong></p>
